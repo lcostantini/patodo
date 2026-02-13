@@ -1,0 +1,26 @@
+[
+  {
+    "id": "060205e8-6769-4597-996e-8d287d274fc2",
+    "description": "testing a new task v2",
+    "category": "test",
+    "status": "todo",
+    "timestamp": "2026-01-02T20:36:40.346304",
+    "result_comment": null
+  },
+  {
+    "id": "bfaff7d3-2f0b-4157-98bf-d39ef3f6edea",
+    "description": "another task",
+    "category": "new-category",
+    "status": "todo",
+    "timestamp": "2026-01-02T20:36:56.430889",
+    "result_comment": null
+  },
+  {
+    "id": "52625698-1674-4551-889f-ea2a758c9bb7",
+    "description": "other",
+    "category": "other",
+    "status": "in-progress",
+    "timestamp": "2026-01-02T20:37:06.736030",
+    "result_comment": null
+  }
+]
